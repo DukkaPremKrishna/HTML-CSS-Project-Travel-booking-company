@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incredible India - Travel Booking</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Incredible India</div>
+                <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+                <ul class="nav-links">
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#booking">Book Now</a></li>
+                    <li><a href="#upcoming">Upcoming Trips</a></li>
+                    <li><a href="#about">About Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Discover India's Wonders</h1>
+                <p>Experience the diversity of India with our curated travel packages. Special 25% discount for first-time travelers!</p>
+                <a href="#booking" class="btn">Book Your Adventure</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- Countdown Timer (CSS-only) -->
+        <div class="countdown">
+            <h2>Limited Time Offer!</h2>
+            <p>Hurry! This exclusive offer expires in:</p>
+            <div class="timer"></div>
+        </div>
+
+        <!-- Destinations Section -->
+        <section id="destinations">
+            <h2 class="section-title">Popular Destinations</h2>
+            <div class="destinations">
+                <!-- Destination Card 1 -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Taj Mahal">
+                    </div>
+                    <div class="card-content">
+                        <h3>Taj Mahal, Agra</h3>
+                        <p>The iconic white marble mausoleum and one of the Seven Wonders of the World, a symbol of eternal love.</p>
+                        <div class="price">₹ 5,999</div>
+                    </div>
+                </div>
+
+                <!-- Destination Card 2 -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="https://tourcrafts.com/wp-content/uploads/2022/10/goa-4.jpg" alt="Goa Beaches">
+                    </div>
+                    <div class="card-content">
+                        <h3>Goa Beaches</h3>
+                        <p>Golden sands, palm trees, vibrant nightlife and Portuguese heritage make Goa a perfect getaway.</p>
+                        <div class="price">₹ 8,499</div>
+                    </div>
+                </div>
+
+                <!-- Destination Card 3 -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="https://www.ekeralatourism.net/wp-content/uploads/2019/04/keralabacwater-sept.jpg" alt="Kerala Backwaters">
+                    </div>
+                    <div class="card-content">
+                        <h3>Kerala Backwaters</h3>
+                        <p>Serene network of lagoons and lakes best experienced on a traditional houseboat through coconut groves.</p>
+                        <div class="price">₹ 12,999</div>
+                    </div>
+                </div>
+
+                <!-- Destination Card 4 -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg" alt="Jaipur">
+                    </div>
+                    <div class="card-content">
+                        <h3>Jaipur, Rajasthan</h3>
+                        <p>The Pink City with magnificent palaces, forts, and rich cultural heritage in the Thar Desert.</p>
+                        <div class="price">₹ 7,499</div>
+                    </div>
+                </div>
+
+                <!-- Destination Card 5 -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="https://grandholidayparkvacation.com/uploads/62208357b184e_1646297943.jpg" alt="Ladakh">
+                    </div>
+                    <div class="card-content">
+                        <h3>Ladakh</h3>
+                        <p>Breathtaking Himalayan landscapes, Buddhist monasteries, and adventure activities in "Little Tibet".</p>
+                        <div class="price">₹ 15,999</div>
+                    </div>
+                </div>
+
+                <!-- Destination Card 6 -->
+                <div class="destination-card">
+                    <div class="card-img">
+                        <img src="https://s7ap1.scene7.com/is/image/incredibleindia/manikarnika-ghat-city-hero?qlt=82&ts=1727959374496" alt="Varanasi">
+                    </div>
+                    <div class="card-content">
+                        <h3>Varanasi</h3>
+                        <p>The spiritual capital of India with sacred Ghats along the Ganges river, oldest living city in the world.</p>
+                        <div class="price">₹ 6,499</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Form -->
+        <section id="booking">
+            <h2 class="section-title">Book Your Trip</h2>
+            <div class="booking">
+                <form action="#" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="Enter your email">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="destination">Destination</label>
+                            <select id="destination" name="destination" required>
+                                <option value="" disabled selected>Select Destination</option>
+                                <option value="agra">Taj Mahal, Agra</option>
+                                <option value="goa">Goa Beaches</option>
+                                <option value="kerala">Kerala Backwaters</option>
+                                <option value="jaipur">Jaipur, Rajasthan</option>
+                                <option value="ladakh">Ladakh</option>
+                                <option value="varanasi">Varanasi</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="checkin">Check-in Date</label>
+                            <input type="date" id="checkin" name="checkin" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="checkout">Check-out Date</label>
+                            <input type="date" id="checkout" name="checkout" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <input type="number" id="guests" name="guests" min="1" required placeholder="Number of travelers">
+                        </div>
+                        <div class="form-group">
+                            <label for="package">Package Type</label>
+                            <select id="package" name="package" required>
+                                <option value="" disabled selected>Select Package</option>
+                                <option value="basic">Basic</option>
+                                <option value="standard">Standard</option>
+                                <option value="premium">Premium</option>
+                                <option value="luxury">Luxury</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Special Requirements</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Any special requests or requirements"></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Book Now & Get 25% Off</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title">About Us</h2>
+                <div class="about-content">
+                    <div class="about-img">
+                        <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Travel Team">
+                    </div>
+                    <div class="about-text">
+                        <h2>Our Story</h2>
+                        <p>Incredible India Travels was founded in 2005 with a passion to showcase the rich cultural heritage and breathtaking landscapes of India to the world. What began as a small team of travel enthusiasts has grown into one of India's most trusted travel agencies.</p>
+                        <p>We specialize in creating personalized travel experiences that go beyond typical tourist itineraries. Our local experts design journeys that connect you with authentic cultural experiences, hidden gems, and unforgettable adventures.</p>
+                        <p>With over 15,000 satisfied customers and partnerships with local communities across India, we're committed to responsible tourism that benefits both travelers and destinations.</p>
+                        <p>Our mission is simple: to help you discover the real India while ensuring your comfort, safety, and enjoyment throughout your journey.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upcoming Trips Section -->
+        <section class="upcoming-trips" id="upcoming">
+            <div class="container">
+                <h2 class="section-title">Upcoming Trips</h2>
+                <table class="trip-table">
+                    <thead>
+                        <tr>
+                            <th>Destination</th>
+                            <th>Dates</th>
+                            <th>Duration</th>
+                            <th>Budget (per person)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Himalayan Trek (Himachal)</td>
+                            <td>June 15-22, 2025</td>
+                            <td>7 days</td>
+                            <td class="budget">18,500</td>
+                        </tr>
+                        <tr>
+                            <td>Kerala Backwaters Tour</td>
+                            <td>July 5-10, 2025</td>
+                            <td>5 days</td>
+                            <td class="budget">12,999</td>
+                        </tr>
+                        <tr>
+                            <td>Rajasthan Cultural Journey</td>
+                            <td>August 10-18, 2025</td>
+                            <td>8 days</td>
+                            <td class="budget">22,750</td>
+                        </tr>
+                        <tr>
+                            <td>Goa Beach Holiday</td>
+                            <td>September 1-7, 2025</td>
+                            <td>6 days</td>
+                            <td class="budget">15,300</td>
+                        </tr>
+                        <tr>
+                            <td>North East Explorer</td>
+                            <td>October 5-15, 2025</td>
+                            <td>10 days</td>
+                            <td class="budget">28,900</td>
+                        </tr>
+                        <tr>
+                            <td>Golden Triangle Tour</td>
+                            <td>November 10-17, 2025</td>
+                            <td>7 days</td>
+                            <td class="budget">19,500</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Incredible India</h3>
+                    <p>Your trusted partner for authentic travel experiences across India's diverse landscapes and cultures.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="#destinations">Destinations</a>
+                    <a href="#booking">Book Now</a>
+                    <a href="#about">About Us</a>
+                    <a href="#upcoming">Upcoming Trips</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p>Email: travel@gmail.com</p>
+                    <p>Phone: +91 1234567890</p>
+                    <p>Address: 123 Travel Plaza, Hyderabad</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Incredible India Travels. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
